@@ -3,7 +3,7 @@ from flask import Flask, flash
 app=Flask(__name__)
 
 
-
+# Set a secret key for session management (required for flashing messages)
 
 @app.route('/')
 def home():
